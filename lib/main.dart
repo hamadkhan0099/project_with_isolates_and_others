@@ -11,7 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter master branch',
+      title: 'Flutter master stash branch',
       theme: ThemeData(
         // This is the theme of your application.
         //
