@@ -1,6 +1,6 @@
 # project_with_isolates_and_others
 
-A new Flutter project.
+A new Git Hub Project.
 
 ## Getting Started
 
